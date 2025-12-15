@@ -1,2 +1,2 @@
-# Cartian-s-Legacy
+# Cartians-Legacy
 2D RPG Made in Godot
